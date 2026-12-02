@@ -206,7 +206,7 @@ if (document.getElementById("enquiryForm")) {
                 return value && label + ": " + value;
             })
             .filter(Boolean);
-        const url = "https://wa.me/917736853359?text="
+        const url = "https://wa.me/910000000000?text="
             + encodeURIComponent(["*Room Booking Enquiry - ABC Rooms*", ...lines].join("\n"));
         const chat = window.open(url, "_blank");
         if (chat) chat.opener = null;
