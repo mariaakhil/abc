@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Rooms | TLTA Group</title>
+    <meta name="description" content="ABC Rooms by TLTA Group - The Levites Team Associate.">
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header" id="siteHeader">
+        <!-- Top bar -->
+        <div class="topbar">
+            <div class="topbar-inner">
+                <a href="mailto:blessycsimon@gmail.com">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                    blessycsimon@gmail.com
+                </a>
+                <a href="tel:+917736853359">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+                    +91 77368 53359
+                </a>
+            </div>
+        </div>
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="brand">
+                <img src="logo.png" alt="ABC Rooms - TLTA Group logo" class="brand-logo" width="339" height="257">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" aria-current="page">Home</a></li>
+                <li><a href="facilities.html" class="nav-link" data-section="facilities">Facilities</a></li>
+                <li><a href="gallery.html" class="nav-link" data-section="gallery">Gallery</a></li>
+                <li><a href="contact.html" class="nav-cta" data-section="contact">Contact Us</a></li>
+                <li>
+                    <a href="tel:+917736853359" class="nav-phone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+                        +91 77368 53359
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <section class="page-section hero" id="home">
+
+            <!-- Background slides: replace these sample photos with photos of your own rooms -->
+            <div class="hero-slides" aria-hidden="true">
+                <img src="images/hero-1.jpg" alt="" class="hero-slide active">
+                <img src="images/hero-2.jpg" alt="" class="hero-slide">
+                <img src="images/hero-3.jpg" alt="" class="hero-slide">
+            </div>
+
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <p class="eyebrow">The Levites Team Associate</p>
+                    <h1>Stay in Comfort at <span>ABC Rooms</span></h1>
+                    <p class="hero-text">Elegant spaces, restful nights and warm hospitality, so you can feel at home from the moment you arrive.</p>
+                    <div class="hero-actions">
+                        <a href="facilities.html" class="btn btn-gold">
+                            Explore Facilities
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a href="gallery.html" class="btn btn-glass">View Gallery</a>
+                    </div>
+                </div>
+
+                <div class="hero-controls">
+                    <button type="button" class="hero-thumb active" aria-current="true">
+                        <img src="images/hero-1.jpg" alt="">
+                        <span class="thumb-label"><small>01</small>Comfort</span>
+                        <span class="thumb-progress"></span>
+                    </button>
+                    <button type="button" class="hero-thumb">
+                        <img src="images/hero-2.jpg" alt="">
+                        <span class="thumb-label"><small>02</small>Elegance</span>
+                        <span class="thumb-progress"></span>
+                    </button>
+                    <button type="button" class="hero-thumb">
+                        <img src="images/hero-3.jpg" alt="">
+                        <span class="thumb-label"><small>03</small>Relax</span>
+                        <span class="thumb-progress"></span>
+                    </button>
+                    <button type="button" class="hero-pause" aria-label="Pause slideshow">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-pause"><path d="M9 5v14M15 5v14"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-play"><path d="M8 5l11 7-11 7z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="aboutTitle">
+
+            <div class="container about-intro">
+
+                <!-- Sample photos: replace with photos of your own rooms -->
+                <div class="about-media reveal">
+                    <img src="images/hero-2.jpg" alt="Furnished room with bed and sofa" class="about-img-main" loading="lazy">
+                    <img src="images/hero-3.jpg" alt="Bright bedroom with double bed" class="about-img-small" loading="lazy">
+                    <div class="about-badge">
+                        <strong>AC</strong>
+                        <span>Single &amp; Double Rooms</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <p class="section-tag">ABC Rooms</p>
+                    <h2 id="aboutTitle">Welcome to Your Comfortable Stay <span>for Every Journey!</span></h2>
+                    <p class="about-question">Travelling with a group and looking for well-equipped accommodation?</p>
+                    <p>An initiative under TLTA (The Levites Team Associate), ABC Rooms offers fully furnished, air-conditioned rooms that cater to the needs of couples, tourists, families, and groups travelling together.</p>
+                    <p>With single and double room arrangements available, we provide convenient accommodation options to suit different group sizes. Experience a pleasant stay where comfort and convenience go hand in hand.</p>
+                    <ul class="guest-list" aria-label="Our rooms suit">
+                        <li>Couples</li>
+                        <li>Tourists</li>
+                        <li>Families</li>
+                        <li>Groups</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="container about-story">
+                <div class="story-heading reveal">
+                    <p class="section-tag">About Us</p>
+                    <h3>Group accommodation made simple, comfortable and convenient</h3>
+                </div>
+                <div class="story-text reveal">
+                    <p>At ABC Rooms, we aim to make group accommodation simple, comfortable, and convenient. We provide fully furnished AC rooms designed to meet the accommodation needs of individuals as well as people travelling in groups.</p>
+                    <p>Group travel often involves coordinating accommodation for several people while ensuring everyone has access to the necessary comforts. Keeping this in mind, we offer single and double rooms that can be booked according to the requirements of the group.</p>
+                    <p>Our rooms are equipped with essential furnishings and a compact dining area, giving guests additional convenience during their stay. Whether you are visiting with a tourist group, travelling with family and friends, or arranging accommodation for a group excursion, ABC Rooms offers a suitable place to stay.</p>
+                </div>
+            </div>
+
+            <div class="about-features">
+                <div class="container">
+                    <p class="features-intro reveal">With facilities such as ample car parking, CCTV surveillance, complimentary internet access, round-the-clock power availability, and hot water, we take care of the everyday requirements that contribute to a comfortable visit.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="page-section facilities" id="facilities" aria-labelledby="facilitiesTitle">
+            <div class="container">
+
+                <div class="fac-heading reveal">
+                    <p class="section-tag">What We Offer</p>
+                    <h2 id="facilitiesTitle">Our <span>Facilities</span></h2>
+                    <p>Everyday essentials that make your stay comfortable, safe and convenient.</p>
+                </div>
+
+                <ul class="fac-grid">
+                    <li class="fac-card fac-feature fac-photo reveal">
+                        <img src="images/hero-1.jpg" alt="" loading="lazy">
+                        <span class="fac-number" aria-hidden="true">01</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="9" rx="2"/><path d="M6 9.5h12M7 17c0 2-1 3-2.5 3M12 17v4M17 17c0 2 1 3 2.5 3"/></svg></span>
+                            <h3>Air-Conditioned Rooms</h3>
+                            <p>Fully furnished rooms with essential furniture and AC, arranged for a restful stay.</p>
+                        </div>
+                    </li>
+                    <li class="fac-card fac-wide fac-photo reveal">
+                        <img src="images/hero-3.jpg" alt="" loading="lazy">
+                        <span class="fac-number" aria-hidden="true">02</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="2"/></svg></span>
+                            <h3>Single &amp; Double Occupancy</h3>
+                            <p>Flexible options for individuals, couples and larger travelling groups.</p>
+                        </div>
+                    </li>
+                    <li class="fac-card reveal">
+                        <span class="fac-number" aria-hidden="true">03</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 3v18M18 21V3c-2.5 1.5-4 4.5-4 9h4"/></svg></span>
+                            <h3>In-Room Dining</h3>
+                            <p>A compact dining space in every room for convenient meals.</p>
+                        </div>
+                    </li>
+                    <li class="fac-card reveal">
+                        <span class="fac-number" aria-hidden="true">04</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+                            <h3>24-Hour CCTV</h3>
+                            <p>Cameras in common areas and key locations for a safer stay.</p>
+                        </div>
+                    </li>
+                    <li class="fac-card reveal">
+                        <span class="fac-number" aria-hidden="true">05</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></span>
+                            <h3>Car Parking</h3>
+                            <p>A separate, designated parking space for our guests.</p>
+                        </div>
+                    </li>
+                    <li class="fac-card reveal">
+                        <span class="fac-number" aria-hidden="true">06</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg></span>
+                            <h3>Free Wi-Fi</h3>
+                            <p>Stay in touch, browse and check travel details with ease.</p>
+                        </div>
+                    </li>
+                    <li class="fac-card reveal">
+                        <span class="fac-number" aria-hidden="true">07</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+                            <h3>24-Hour Power</h3>
+                            <p>Power availability throughout the day and night.</p>
+                        </div>
+                    </li>
+                    <li class="fac-card reveal">
+                        <span class="fac-number" aria-hidden="true">08</span>
+                        <div class="fac-body">
+                            <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></svg></span>
+                            <h3>Hot Water</h3>
+                            <p>Freshen up comfortably and keep to your daily routine.</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="fac-more">
+                    <a href="facilities.html" class="btn btn-gold">View All Facilities</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="book" id="book" aria-labelledby="bookTitle">
+            <div class="container">
+                <div class="book-banner reveal">
+
+                    <!-- Sample photo: replace with a photo of your own rooms -->
+                    <img src="images/hero-2.jpg" alt="" class="book-bg" loading="lazy">
+
+                    <div class="book-content">
+                        <p class="book-tag">Group Stays Welcome</p>
+                        <h2 id="bookTitle">Ready to Book Your <span>Comfortable Stay?</span></h2>
+                        <p class="book-text">Single and double AC rooms for couples, tourists, families and groups travelling together.</p>
+                        <ul class="book-points">
+                            <li>AC Rooms</li>
+                            <li>Free Wi-Fi</li>
+                            <li>Car Parking</li>
+                            <li>Hot Water</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-card">
+                        <span class="book-ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                        <p class="book-card-label">Call to check availability</p>
+                        <a href="tel:+917736853359" class="book-number">+91 77368 53359</a>
+                        <a href="tel:+917736853359" class="btn btn-gold btn-shine">Book Now</a>
+                        <a href="mailto:blessycsimon@gmail.com?subject=Room%20Booking%20Enquiry" class="btn btn-glass"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> Email Enquiry</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="why" id="why" aria-labelledby="whyTitle">
+            <div class="container why-layout">
+
+                <div class="why-side">
+                    <p class="section-tag">Our Promise</p>
+                    <h2 id="whyTitle">Why Choose <span>ABC Rooms?</span></h2>
+                    <p class="why-lead">Comfort, convenience and security for every kind of journey.</p>
+                    <!-- Sample photo: replace with a photo of your own rooms -->
+                    <div class="why-photo">
+                        <img src="images/hero-1.jpg" alt="Furnished room with a large bed and warm lamps" loading="lazy">
+                    </div>
+                    <a href="#book" class="btn btn-gold">Book Your Stay</a>
+                </div>
+
+                <ol class="why-list">
+                    <li class="why-item reveal">
+                        <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></span>
+                        <div>
+                            <h3>Groups &amp; Couples</h3>
+                            <p>Convenient accommodation arrangements for tourist groups and couples.</p>
+                        </div>
+                        <span class="why-number" aria-hidden="true">01</span>
+                    </li>
+                    <li class="why-item reveal">
+                        <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.5 7-11.5a7 7 0 0 0-14 0C5 15.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                        <div>
+                            <h3>AC Rooms, Prime Locations</h3>
+                            <p>Well-furnished, air-conditioned rooms for a pleasant indoor experience at prime locations.</p>
+                        </div>
+                        <span class="why-number" aria-hidden="true">02</span>
+                    </li>
+                    <li class="why-item reveal">
+                        <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="2"/></svg></span>
+                        <div>
+                            <h3>Single &amp; Double Rooms</h3>
+                            <p>Availability of single and double rooms to meet varying occupancy requirements.</p>
+                        </div>
+                        <span class="why-number" aria-hidden="true">03</span>
+                    </li>
+                    <li class="why-item reveal">
+                        <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 3v18M18 21V3c-2.5 1.5-4 4.5-4 9h4"/></svg></span>
+                        <div>
+                            <h3>In-Room Dining</h3>
+                            <p>Individual dining spaces within the rooms for added convenience.</p>
+                        </div>
+                        <span class="why-number" aria-hidden="true">04</span>
+                    </li>
+                    <li class="why-item reveal">
+                        <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg></span>
+                        <div>
+                            <h3>Essential Amenities</h3>
+                            <p>Essential amenities including free Wi-Fi, 24-hour power supply, and hot water.</p>
+                        </div>
+                        <span class="why-number" aria-hidden="true">05</span>
+                    </li>
+                    <li class="why-item reveal">
+                        <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8.5 15.5l2.5 2.5 4.5-4.5"/></svg></span>
+                        <div>
+                            <h3>Bulk Reservations</h3>
+                            <p>Suitable arrangements for bulk room reservations, making group accommodation planning easier.</p>
+                        </div>
+                        <span class="why-number" aria-hidden="true">06</span>
+                    </li>
+                    <li class="why-item reveal">
+                        <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+                        <div>
+                            <h3>Safe &amp; Hassle-Free</h3>
+                            <p>A comfortable and secured setting with essential facilities to make every stay convenient and hassle-free.</p>
+                        </div>
+                        <span class="why-number" aria-hidden="true">07</span>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+        <section class="page-section gallery" id="gallery" aria-labelledby="galleryTitle">
+            <div class="container">
+
+                <div class="fac-heading reveal">
+                    <p class="section-tag">Take a Look</p>
+                    <h2 id="galleryTitle">Our <span>Gallery</span></h2>
+                    <p>A glimpse of comfortable rooms and inviting spaces.</p>
+                </div>
+
+                <div class="gal-filters reveal" role="group" aria-label="Filter photos">
+                    <button type="button" class="gal-filter active" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="gal-filter" data-filter="rooms" aria-pressed="false">Rooms</button>
+                    <button type="button" class="gal-filter" data-filter="interiors" aria-pressed="false">Interiors</button>
+                </div>
+
+                <!-- Sample photos: replace the files in the images folder with photos of your property -->
+                <ul class="gal-grid">
+                    <li class="gal-item gal-big reveal" data-category="rooms">
+                        <button type="button" class="gal-button" aria-label="View larger: Group Stay">
+                            <img src="images/gallery-1.jpg" alt="Large room with two double beds" loading="lazy">
+                            <span class="gal-caption"><small>Rooms</small>Group Stay</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                    <li class="gal-item reveal" data-category="rooms">
+                        <button type="button" class="gal-button" aria-label="View larger: Double Room">
+                            <img src="images/gallery-2.jpg" alt="Double bed with a dark panelled headboard" loading="lazy">
+                            <span class="gal-caption"><small>Rooms</small>Double Room</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                    <li class="gal-item reveal" data-category="interiors">
+                        <button type="button" class="gal-button" aria-label="View larger: Bathroom">
+                            <img src="images/gallery-4.jpg" alt="Bathroom with a glass shower and vanity" loading="lazy">
+                            <span class="gal-caption"><small>Interiors</small>Bathroom</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                    <li class="gal-item gal-wide reveal" data-category="interiors">
+                        <button type="button" class="gal-button" aria-label="View larger: Seating Area">
+                            <img src="images/hero-2.jpg" alt="Room with a sofa, bed and long curtains" loading="lazy">
+                            <span class="gal-caption"><small>Interiors</small>Seating Area</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                    <li class="gal-item reveal" data-category="rooms">
+                        <button type="button" class="gal-button" aria-label="View larger: Comfort Room">
+                            <img src="images/hero-1.jpg" alt="Large bed with two warm bedside lamps" loading="lazy">
+                            <span class="gal-caption"><small>Rooms</small>Comfort Room</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                    <li class="gal-item reveal" data-category="interiors">
+                        <button type="button" class="gal-button" aria-label="View larger: Dining Space">
+                            <img src="images/gallery-5.jpg" alt="Dining table with green chairs" loading="lazy">
+                            <span class="gal-caption"><small>Interiors</small>Dining Space</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                    <li class="gal-item reveal" data-category="rooms">
+                        <button type="button" class="gal-button" aria-label="View larger: Garden View">
+                            <img src="images/gallery-3.jpg" alt="Bedroom with wooden doors opening to greenery" loading="lazy">
+                            <span class="gal-caption"><small>Rooms</small>Garden View</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                    <li class="gal-item reveal" data-category="rooms">
+                        <button type="button" class="gal-button" aria-label="View larger: Bright Room">
+                            <img src="images/hero-3.jpg" alt="Bright bedroom with a city view" loading="lazy">
+                            <span class="gal-caption"><small>Rooms</small>Bright Room</span>
+                            <span class="gal-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="fac-more">
+                    <a href="gallery.html" class="btn btn-gold">View Full Gallery</a>
+                </div>
+
+            </div>
+
+            <dialog class="lightbox" aria-label="Photo viewer">
+                <button type="button" class="lb-button lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+                <button type="button" class="lb-button lb-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <figure>
+                    <img src="images/gallery-1.jpg" alt="">
+                    <figcaption aria-live="polite"></figcaption>
+                </figure>
+                <button type="button" class="lb-button lb-next" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </dialog>
+        </section>
+
+        <section class="page-section contact" id="contact" aria-labelledby="contactTitle">
+            <div class="container">
+
+                <div class="fac-heading reveal">
+                    <p class="section-tag">Get in Touch</p>
+                    <h2 id="contactTitle">Contact <span>Us</span></h2>
+                    <p>Tell us your travel dates and group size, and plan your stay with us.</p>
+                </div>
+
+                <div class="contact-layout">
+
+                    <div class="contact-info reveal">
+                        <h3>Let&rsquo;s Plan Your Stay</h3>
+                        <p>Call or email us for room availability, group arrangements and bulk reservations.</p>
+
+                        <ul class="contact-list">
+                            <li>
+                                <a href="tel:+917736853359" class="contact-item">
+                                    <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                                    <span><small>Call Us</small>+91 77368 53359</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:blessycsimon@gmail.com" class="contact-item">
+                                    <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+                                    <span><small>Email Us</small>blessycsimon@gmail.com</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://wa.me/917736853359?text=Hello%20ABC%20Rooms%2C%20I%20would%20like%20to%20enquire%20about%20a%20room%20booking."
+                                   class="contact-item" target="_blank" rel="noopener">
+                                    <span class="feature-icon wa-icon"><svg viewBox="0 0 32 32" aria-hidden="true"> <path class="wa-bubble" d="M16 3.5A12.4 12.4 0 0 0 5.4 22.3L3.6 28.6l6.5-1.7A12.4 12.4 0 1 0 16 3.5z"/> <path class="wa-phone" d="M12.1 9.8c.4 0 .7 0 1 .7l1.3 3.1c.1.3.1.5-.1.8l-1 1.2c-.2.2-.3.4-.1.8a11 11 0 0 0 5 4.4c.4.2.6.1.8-.1l1.2-1.5c.3-.3.5-.3.8-.2l3 1.4c.4.2.6.3.6.5.1.8-.2 2-1 2.700-.8.8-2 1.2-3.200 1.1-1.600-.2-3.700-.8-6.200-3-3-2.600-4.700-5.700-4.800-7.600-.1-1.700.8-3 1.4-3.600.4-.5.9-.7 1.300-.7z"/> </svg></span>
+                                    <span><small>WhatsApp</small>Chat with us</span>
+                                </a>
+                            </li>
+                            <li class="contact-item">
+                                <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></span>
+                                <span><small>Group Stays</small>Single &amp; double AC rooms</span>
+                            </li>
+                        </ul>
+
+                        <p class="contact-brand">TLTA Group &ndash; The Levites Team Associate</p>
+                    </div>
+
+                    <form class="contact-form reveal" id="enquiryForm">
+                        <h3>Send an Enquiry</h3>
+
+                        <div class="form-grid">
+                            <label class="field">
+                                <span>Your Name</span>
+                                <input type="text" name="name" autocomplete="name" placeholder="Full name" required>
+                            </label>
+                            <label class="field">
+                                <span>Phone Number</span>
+                                <input type="tel" name="phone" autocomplete="tel" placeholder="Your phone number" required>
+                            </label>
+                            <label class="field">
+                                <span>Check-in</span>
+                                <input type="date" name="checkin">
+                            </label>
+                            <label class="field">
+                                <span>Check-out</span>
+                                <input type="date" name="checkout">
+                            </label>
+                            <label class="field">
+                                <span>Room Type</span>
+                                <select name="room">
+                                    <option>Single Room</option>
+                                    <option>Double Room</option>
+                                    <option>Both / Group Booking</option>
+                                </select>
+                            </label>
+                            <label class="field">
+                                <span>Guests</span>
+                                <input type="number" name="guests" min="1" inputmode="numeric" placeholder="Number of guests">
+                            </label>
+                            <label class="field field-full">
+                                <span>Message</span>
+                                <textarea name="message" rows="4" placeholder="Anything else we should know?"></textarea>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-shine">Send on WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        <p class="form-note" role="status">This opens WhatsApp with your details filled in. Press send there to complete your enquiry.</p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+                <a href="#home" class="footer-logo"><img src="logo.png" alt="ABC Rooms - TLTA Group logo" width="339" height="257" loading="lazy"></a>
+                <p>Fully furnished, air-conditioned single and double rooms for couples, tourists, families and groups travelling together.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="facilities.html">Facilities</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h4>Facilities</h4>
+                <ul class="footer-links">
+                    <li>AC Rooms</li>
+                    <li>In-Room Dining</li>
+                    <li>Car Parking</li>
+                    <li>Free Wi-Fi</li>
+                    <li>24-Hour CCTV</li>
+                    <li>Hot Water</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <ul class="footer-contact">
+                    <li><a href="tel:+917736853359"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+91 77368 53359</a></li>
+                    <li><a href="mailto:blessycsimon@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>blessycsimon@gmail.com</a></li>
+                </ul>
+                <a href="#book" class="btn btn-gold">Book Now</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year">2026</span> ABC Rooms &middot; TLTA Group. All rights reserved.</p>
+                <a href="#home" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp button: copy this onto every new page -->
+    <a href="https://wa.me/917736853359?text=Hello%20ABC%20Rooms%2C%20I%20would%20like%20to%20enquire%20about%20a%20room%20booking."
+       class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp (opens in a new tab)">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path class="wa-bubble" d="M16 3.5A12.4 12.4 0 0 0 5.4 22.3L3.6 28.6l6.5-1.7A12.4 12.4 0 1 0 16 3.5z"/>
+            <path class="wa-phone" d="M12.1 9.8c.4 0 .7 0 1 .7l1.3 3.1c.1.3.1.5-.1.8l-1 1.2c-.2.2-.3.4-.1.8a11 11 0 0 0 5 4.4c.4.2.6.1.8-.1l1.2-1.5c.3-.3.5-.3.8-.2l3 1.4c.4.2.6.3.6.5.1.8-.2 2-1 2.700-.8.8-2 1.2-3.200 1.1-1.600-.2-3.700-.8-6.200-3-3-2.600-4.700-5.700-4.800-7.600-.1-1.700.8-3 1.4-3.600.4-.5.9-.7 1.300-.7z"/>
+        </svg>
+        <span class="wa-tip">Chat on WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
